@@ -1,0 +1,11 @@
+torch
+torchvision
+timm
+transformers
+xgboost
+scikit-learn
+pandas
+numpy
+opencv-python
+tqdm
+Pillow
